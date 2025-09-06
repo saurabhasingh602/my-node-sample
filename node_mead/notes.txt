@@ -1,0 +1,5 @@
+The file was created by node js
+
+
+This line of text is appended by 
+using appendFileSync method of fs module.
